@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="forestGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#235249" />
+      <stop offset="100%" stop-color="#102823" />
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E4C896" />
+      <stop offset="100%" stop-color="#C79B54" />
+    </linearGradient>
+  </defs>
+  <circle cx="32" cy="32" r="30" fill="url(#forestGrad)" stroke="url(#goldGrad)" stroke-width="2.8" />
+  <circle cx="32" cy="32" r="25.5" fill="none" stroke="#C79B54" stroke-opacity="0.35" stroke-width="0.9" />
+  <text
+    x="32"
+    y="40.5"
+    text-anchor="middle"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="25"
+    font-weight="700"
+    letter-spacing="1.2"
+    fill="url(#goldGrad)"
+  >AE</text>
+</svg>
